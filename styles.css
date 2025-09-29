@@ -1,0 +1,133 @@
+/* 🌸 Roo's Website for Ash 🌸 */
+
+/* Color palette – soft romantic but different from Ash's */
+:root {
+  --bg: #fdf6f6;         /* very light pink background */
+  --card: #ffffff;       /* white cards */
+  --text: #2d2d2d;       /* dark gray text */
+  --accent: #d946ef;     /* pink-purple accent */
+  --accent-dark: #a21caf; /* deeper purple */
+}
+
+/* Reset */
+•⁠  ⁠{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* Header */
+header.top {
+  background: var(--accent);
+  color: white;
+  padding: 1.2rem 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+header .wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+}
+
+.brand {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.nav a {
+  color: white;
+  margin-left: 1rem;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav a:hover {
+  color: #ffe4fa;
+}
+
+/* Hero section */
+.hero {
+  text-align: center;
+  padding: 4rem 1rem;
+  background: linear-gradient(135deg, #fbcfe8, #d946ef);
+  color: white;
+  border-radius: 0 0 20px 20px;
+  margin-bottom: 2rem;
+}
+
+.hero h2 {
+  font-size: 2.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero .lede {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* Cards */
+.card {
+  background: var(--card);
+  padding: 2rem;
+  margin: 1.5rem auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  width: 90%;
+  max-width: 800px;
+}
+
+.card h3 {
+  color: var(--accent-dark);
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.card h4 {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  color: var(--accent);
+}
+
+.card p, .card ul {
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}
+
+.card ul {
+  padding-left: 1.2rem;
+  list-style-type: "💜 ";
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1.5rem 0;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Small screen */
+@media (max-width: 600px) {
+  .brand {
+    font-size: 1.4rem;
+  }
+  .nav a {
+    margin-left: 0.5rem;
+    font-size: 0.9rem;
+  }
+  .hero h2 {
+    font-size: 1.8rem;
+  }
+}
